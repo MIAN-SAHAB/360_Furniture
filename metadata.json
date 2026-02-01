@@ -1,0 +1,8 @@
+
+{
+  "name": "360 Furniture Platform",
+  "description": "A high-end multi-tenant furniture platform with 3D product visualization, AR support, and sophisticated multi-level administration dashboards.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
